@@ -1,0 +1,41 @@
+﻿# Environments
+venv/
+.venv/
+env/
+node_modules/
+__pycache__/
+catboost_info/
+
+# Research paper and LaTeX files
+*.tex
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.pdf
+*.bib
+*.zip
+
+# Notes and Markdown
+*.md
+!README.md
+*.txt
+
+# LaTeX manipulation scripts (not core ML research code)
+apply_better_bib.py
+deep_clean.py
+diplomatic_update.py
+fix_authors.py
+fix_authors_proper.py
+fix_tex2.py
+insert_figs.py
+insert_missing_figs.py
+parse_and_anon.py
+sanitize_terms.py
+update_docs.py
+update_v2.py
+gen_update_v2.py
+
+# System
+.DS_Store
